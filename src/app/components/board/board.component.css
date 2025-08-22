@@ -1,0 +1,37 @@
+.heading{
+    text-align: center;
+    text-transform: uppercase;
+    font-weight:  900!important;
+    color: aliceblue;
+}
+
+table{
+    margin: auto;
+}
+
+.button-container
+{
+    display:  flex;
+    justify-content: center;
+    margin: 10px 10px;
+}
+
+.button-container button{
+    background-color: rgb(53,53,237);
+    color:white;
+    text-transform: uppercase;
+    padding: 10px 10px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.red{
+    background-color: rgb(229, 62, 62);
+}
+
+.green{
+    background-color: rgb(55, 226, 55);
+}
+
+
